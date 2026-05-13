@@ -1,0 +1,36 @@
+CREATE TABLE Article(
+    title TEXT NOT NULL,
+    desc TEXT,
+    date TEXT NOT NULL,
+    imageUrl TEXT
+);
+
+CREATE TABLE Source(
+    id TEXT NOT NULL,
+    name TEXT NOT NULL,
+    desc TEXT NOT NULL,
+    url TEXT NOT NULL
+);
+
+insertArticle:
+INSERT INTO Article(title, desc, date, imageUrl)
+VALUES (?, ?, ?, ?);
+
+selectAllArticles:
+SELECT Article.*
+FROM Article;
+
+removeAllArticles:
+DELETE FROM Article;
+
+insertSource:
+INSERT INTO Source(id, name, desc, url)
+VALUES (?, ?, ?, ?);
+
+selectAllSources:
+SELECT Source.*
+FROM Source;
+
+removeAllSources:
+DELETE FROM Source;
+
